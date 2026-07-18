@@ -23,7 +23,7 @@ exports[`Snapshot 1`] = `
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "35c0b5c723d90590b706f0c0ee89f9370e44d167240d64d14079dc0b5b037bce.zip",
+          "S3Key": "87bf80e64cbc91b49311c93d7700c9cb3d54323932d8cbb1cf5df923723fe3f9.zip",
         },
         "Environment": {
           "Variables": {
